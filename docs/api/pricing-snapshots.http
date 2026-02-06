@@ -1,0 +1,38 @@
+### Pricing Snapshots API
+
+# Create a pricing snapshot for a property
+POST {{baseUrl}}/market/pricing-snapshots
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "propertyId": "3592887",
+  "snapshotDate": "2025-09-09",
+  "snapshotType": "daily",
+  "notes": "Manual snapshot for testing"
+}
+
+###
+
+# Get pricing snapshots for a property
+GET {{baseUrl}}/market/pricing-snapshots?propertyId=3592887&startDate=2024-01-01&endDate=2025-09-30&page=1&limit=30
+Authorization: Bearer {{token}}
+
+###
+
+
+# Generate daily snapshots for all properties
+POST {{baseUrl}}/market/generate-daily-snapshots
+Authorization: Bearer {{token}}
+
+###
+
+# Cleanup old snapshots
+POST {{baseUrl}}/market/cleanup-snapshots?daysToKeep=90
+Authorization: Bearer {{token}}
+
+###
+
+# Get current pricing data for a property (existing endpoint)
+GET {{baseUrl}}/market/user-pricings?propertyId=3592887
+Authorization: Bearer {{token}}

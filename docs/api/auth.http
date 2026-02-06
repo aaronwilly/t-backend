@@ -1,0 +1,39 @@
+POST http://localhost:3001/auth/register
+Content-Type: application/json
+
+{
+  "email": "test12@gmail.com",
+  "password": "Test@123",
+  "username": "John Doe"
+}
+
+###
+POST http://localhost:3001/auth/login
+Content-Type: application/json
+
+{
+  "email": "aahim7406@gmail.com",
+  "password": "Tester@123"
+}
+
+###
+
+GET http://localhost:3001/auth/profile
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0ZXN0MTJAZ21haWwuY29tIiwidXNlcm5hbWUiOiJKb2huIERvZSIsImlhdCI6MTczMzEwMzk2MSwiZXhwIjoxNzMzMTkwMzYxfQ.VQMpfOxTvfI2CN-2OKlb1YOC2dYNUSRTowCNaqP3DPk
+Content-Type: application/json
+
+{
+  "email": "test10@gmail.com",
+  "password": "Test@123"
+}
+
+###
+
+POST http://localhost:3001/auth/logout
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0ZXN0MTJAZ21haWwuY29tIiwidXNlcm5hbWUiOiJKb2huIERvZSIsImlhdCI6MTczMzEwMzk2MSwiZXhwIjoxNzMzMTkwMzYxfQ.VQMpfOxTvfI2CN-2OKlb1YOC2dYNUSRTowCNaqP3DPk
+Content-Type: application/json
+
+{
+  "email": "test10@gmail.com",
+  "password": "Test@123"
+}

@@ -1,0 +1,65 @@
+### Zendesk Items API Documentation
+
+### Get all items with pagination and filtering
+GET http://localhost:3000/zendesk-items?page=1&limit=10&sort_by=created_at&sort_order=DESC
+Content-Type: application/json
+
+###
+
+### Get dropdown options for item creation form
+GET http://localhost:3000/zendesk-items/options/dropdown
+Content-Type: application/json
+
+###
+
+### Create a new item
+POST http://localhost:3000/zendesk-items
+Content-Type: application/json
+
+{
+  "link_id": "BLDG_001",
+  "item_parent": "building",
+  "name": "Security Camera System",
+  "description": "Main entrance security cameras with night vision"
+}
+
+###
+
+### Get item by ID
+GET http://localhost:3000/zendesk-items/1
+Content-Type: application/json
+
+###
+
+### Update item
+PUT http://localhost:3000/zendesk-items/1
+Content-Type: application/json
+
+{
+  "name": "Updated Security Camera System",
+  "description": "Updated description for security cameras"
+}
+
+###
+
+### Delete item
+DELETE http://localhost:3000/zendesk-items/1
+Content-Type: application/json
+
+###
+
+### Get items by link ID
+GET http://localhost:3000/zendesk-items/by-link/BLDG_001
+Content-Type: application/json
+
+###
+
+### Get items by parent type
+GET http://localhost:3000/zendesk-items/by-parent/building
+Content-Type: application/json
+
+###
+
+### Search items
+GET http://localhost:3000/zendesk-items?search=security&item_parent=building&page=1&limit=5
+Content-Type: application/json

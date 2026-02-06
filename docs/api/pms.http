@@ -1,0 +1,10 @@
+###
+
+GET http://localhost:3001/pms/listings
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhYWhpbTc0MDZAZ21haWwuY29tIiwidXNlcm5hbWUiOiJUYWRzYXNkIiwiaWF0IjoxNzMzODgxNTY5LCJleHAiOjE3MzQxNDA3Njl9.WqkjTcH7dnnizNYGDBIoc-BDCUTPpzb-AuEItKW2qf4
+Content-Type: application/json
+
+{
+  "email": "test10@gmail.com",
+  "password": "Test@123"
+}

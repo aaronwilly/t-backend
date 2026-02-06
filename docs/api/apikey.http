@@ -1,0 +1,45 @@
+
+###
+
+POST http://localhost:3001/apikey
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhYWhpbTc0MDZAZ21haWwuY29tIiwidXNlcm5hbWUiOiJUYWRzYXNkIiwiaWF0IjoxNzMzODgxNTY5LCJleHAiOjE3MzQxNDA3Njl9.WqkjTcH7dnnizNYGDBIoc-BDCUTPpzb-AuEItKW2qf4
+Content-Type: application/json
+
+{
+  "name": "Hyatus",
+  "accountId": 133256,
+  "apiKey": "a31f5aca7694d9b423bf46628488ebaac697e804fdb2ce2d041c43791288faa6"
+}
+###
+
+GET http://localhost:3001/apikey
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhYWhpbTc0MDZAZ21haWwuY29tIiwidXNlcm5hbWUiOiJUYWRzYXNkIiwiaWF0IjoxNzMzODgxNTY5LCJleHAiOjE3MzQxNDA3Njl9.WqkjTcH7dnnizNYGDBIoc-BDCUTPpzb-AuEItKW2qf4
+Content-Type: application/json
+
+{
+  "name": "rayhan",
+  "accountId": 4234234,
+  "apiKey": "asdas"
+}
+###
+
+DELETE http://localhost:3001/apikey/67537a18ce3e6d570481c8ac
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0ZXN0MTBAZ21haWwuY29tIiwidXNlcm5hbWUiOiJKb2huIERvZSIsImlhdCI6MTczMzQzOTMyOSwiZXhwIjoxNzMzNTI1NzI5fQ.cuzkxDlKXZQleJKIw-Foot3OL8MNJrv5yqFyycdj8Lw
+Content-Type: application/json
+
+{
+  "name": "rayhan",
+  "accountId": 4234234,
+  "apiKey": "asdas"
+}
+
+###
+
+GET http://localhost:3001/apikey/activate/67537a15ce3e6d570481c8a9
+Cookie: access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhYWhpbTc0MDZAZ21haWwuY29tIiwidXNlcm5hbWUiOiJUYWRzYXNkIiwiaWF0IjoxNzMzODgxMDcyLCJleHAiOjE3MzQxNDAyNzJ9.1bKuOKxlTI9fwPbG0cuymA5VRqO4OQ4_bokaBxVZVf8;
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0ZXN0MTBAZ21haWwuY29tIiwidXNlcm5hbWUiOiJKb2huIERvZSIsImlhdCI6MTczMzQzOTMyOSwiZXhwIjoxNzMzNTI1NzI5fQ.cuzkxDlKXZQleJKIw-Foot3OL8MNJrv5yqFyycdj8Lw
+Content-Type: application/json
+
+{
+ 
+}

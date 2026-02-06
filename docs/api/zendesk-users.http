@@ -1,0 +1,8 @@
+###
+POST http://localhost:3001/zendesk-users
+secret: secret
+Content-Type: application/json
+
+{
+    "account_id": 1268806764950
+}

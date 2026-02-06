@@ -1,0 +1,8 @@
+###
+POST http://localhost:3001/zendesk-comments
+Content-Type: application/json
+
+{
+    "ticket_id": 27,
+    "secret" : "secret"
+}
